@@ -41,7 +41,7 @@ body {
     color: var(--text-main);
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     margin: 0;
-    padding: 20px 240px 40px 40px; /* 240px right padding prevents sidebar overlap */
+    padding: 20px 240px 40px 40px; 
 }
 
 /* ==========================================================================
@@ -50,7 +50,9 @@ body {
 h1 {
     text-align: center;
     margin-bottom: 40px;
+    margin-right: -200px; 
 }
+
 
 h3 {
     text-align: left;
@@ -87,6 +89,7 @@ a {
 .category-link {
     text-decoration: none;
     color: var(--category-link-color);
+    line-height: 1;
 }
 
 /* Element Link Variants (Spells, Evolutions, Entities) */
