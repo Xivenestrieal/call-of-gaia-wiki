@@ -15,14 +15,25 @@
     --frost-spell-color: #0edacf;
     --gravity-spell-color: #a855f7;
 
+    --absolute-zero-color: rgb(8, 239, 247);
+    --major-arcana-color: rgb(214, 9, 129);
+    --singularity-color: rgb(106, 8, 159);
+
     /* Element Hover Colors */
     --blood-spell-color-hover: #ff4d5a;
     --frost-spell-color-hover: #1fffe0;
     --gravity-spell-color-hover: #c77dff;
 
+    --absolute-zero-color-hover: rgb(131, 241, 245);
+    --major-arcana-color-hover: rgb(204, 69, 143);
+    --singularity-color-hover: rgb(121, 65, 151);
+
     /* General Accents */
     --main-title-color: rgba(131, 7, 219, 1);
     --category-link-color: rgb(49, 19, 223);
+
+    /* Custom Unique Links */
+  
 }
 
 /* ==========================================================================
@@ -47,11 +58,6 @@ body {
 /* ==========================================================================
    3. TYPOGRAPHY & GENERAL HEADERS
    ========================================================================== */
-h1 {
-    text-align: center;
-    margin-bottom: 40px;
-    margin-right: -200px; 
-}
 
 
 h3 {
@@ -65,6 +71,8 @@ h3 {
     display: block;
     text-align: center;
     font-weight: bold;
+    margin-bottom: 40px;
+    margin-right: -200px;
 }
 
 .section-title {
@@ -92,6 +100,17 @@ a {
     line-height: 1;
 }
 
+#contact-link {
+  position: fixed;
+  bottom: 3rem; 
+  left: 3rem;  
+}
+
+#contact-link img {
+  width: 3.5rem;
+  height: auto; 
+}
+
 
 /* Element Link Variants (Spells, Evolutions, Entities) */
 .blood-spell-link { color: var(--blood-spell-color); text-decoration: none; }
@@ -103,10 +122,20 @@ a {
 .gravity-spell-link { color: var(--gravity-spell-color); text-decoration: none; }
 .gravity-spell-link:hover { color: var(--gravity-spell-color-hover); }
 
-/* Custom Unique Links */
-.absolute-zero-link { text-decoration: none; color: rgb(8, 239, 247); }
-.major-arcana-link { text-decoration: none; color: rgb(214, 9, 129); }
-.singularity-link { text-decoration: none; color: rgb(106, 8, 159); }
+
+.absolute-zero-link { color: var(--absolute-zero-color); text-decoration: none; }
+.absolute-zero-link:hover { color: var(--absolute-zero-color-hover); }
+
+.major-arcana-link { color: var(--major-arcana-color); text-decoration: none; }
+.major-arcana-link:hover { color: var(--major-arcana-color-hover); }
+
+.singularity-link { color: var(--singularity-color); text-decoration: none; }
+.singularity-link:hover { color: var(--singularity-color-hover); }
+
+.gravity-spell-link { color: var(--gravity-spell-color); text-decoration: none; }
+.gravity-spell-link:hover { color: var(--gravity-spell-color-hover); }
+
+
 
 /* ==========================================================================
    5. WIKI CARDS (Spells, Soul Evolutions, Entities)
@@ -240,14 +269,12 @@ table {
     margin: 0;
 }
 
-.fixed-nav-table tr {
-    line-height: 1.1; 
-}
-
 .fixed-nav-table th, 
 .fixed-nav-table td {
     text-align: right;
     padding: 3px 0;
+    line-height: 1.1; 
+
 }
 
 .fixed-nav-table summary {
@@ -267,4 +294,54 @@ table {
     font-size: 0.9rem;
     display: block;
     padding: 2px 0;
+}
+
+/* ==========================================================================
+   8. MOBILE & TABLET RESPONSIVENESS
+   ========================================================================== */
+@media (max-width: 768px) {
+    body {
+        padding: 15px 15px 80px 15px; /* Extra bottom padding so content isn't hidden behind the sword icon */
+    }
+
+  .main-link {
+        font-size: 2.4rem;
+        margin-right: 0;
+        margin-bottom: 20px;
+    }
+
+    /* 3. Unpin the floating sidebar and place it naturally at the top of the flow */
+    .fixed-nav-table {
+        position: static;
+        transform: none;
+        width: 100%;
+        max-height: none;
+        margin-bottom: 25px;
+    }
+
+    .fixed-nav-table th,
+    .fixed-nav-table td {
+        text-align: left;
+    }
+
+    /* 4. Stack spell cards vertically instead of side-by-side */
+    .spell-card {
+        flex-direction: column;
+    }
+
+    .spell-image-wrapper {
+        border-right: none;
+        border-bottom: 1px solid var(--border-color);
+        padding: 12px;
+    }
+
+    /* 5. Tuck the floating contact sword closer to the corner */
+    #contact-link {
+        bottom: 1rem;
+        left: 1rem;
+    }
+
+    #contact-link img {
+        width: 2.8rem;
+    }
 }
