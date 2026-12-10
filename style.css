@@ -301,7 +301,7 @@ table {
    ========================================================================== */
 @media (max-width: 768px) {
     body {
-        padding: 15px 15px 80px 15px; /* Extra bottom padding so content isn't hidden behind the sword icon */
+        padding: 15px 15px 80px 15px; 
     }
 
   .main-link {
@@ -310,7 +310,6 @@ table {
         margin-bottom: 20px;
     }
 
-    /* 3. Unpin the floating sidebar and place it naturally at the top of the flow */
     .fixed-nav-table {
         position: static;
         transform: none;
@@ -324,7 +323,6 @@ table {
         text-align: left;
     }
 
-    /* 4. Stack spell cards vertically instead of side-by-side */
     .spell-card {
         flex-direction: column;
     }
@@ -335,7 +333,6 @@ table {
         padding: 12px;
     }
 
-    /* 5. Tuck the floating contact sword closer to the corner */
     #contact-link {
         bottom: 1rem;
         left: 1rem;

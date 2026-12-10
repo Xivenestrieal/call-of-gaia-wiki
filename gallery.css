@@ -1,0 +1,59 @@
+
+body.gallery-page {
+    padding: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.gallery-page .main-link {
+    margin-right: 0;
+}
+
+button {
+    font-size: 1rem;
+    padding: 8px 14px;
+    margin-right: 6px;
+    cursor: pointer;
+}
+
+/* The button for the category that is showing */
+.filter-button.active {
+    background-color: #e0e0e0;
+    font-weight: bold;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.gallery-item {
+    background-color: #252529;
+    border: 1px solid #555555;
+    padding: 12px;
+    margin: 0;
+    text-align: center;
+}
+
+.gallery-item img {
+    width: 96px;
+    height: 96px;
+    object-fit: contain;
+    image-rendering: pixelated;
+}
+
+.gallery-item figcaption {
+    margin-top: 8px;
+}
+
+.hidden {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    body.gallery-page {
+        padding: 15px;
+    }
+}

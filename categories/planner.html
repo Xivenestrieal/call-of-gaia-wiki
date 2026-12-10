@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Build Planner - Call Of Gaia</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../planner.css">
+    <script src="../planner.js" defer></script>
+</head>
+
+<body class="planner-page">
+
+    <h1>
+        <a class="main-link" href="../index.html">Call Of Gaia</a>
+    </h1>
+
+    <h1>Build Planner</h1>
+    <p>Plan your spell build. </p>
+
+    <h2>Add a spell</h2>
+
+    <label for="spell-name">Spell name:</label>
+    <input type="text" id="spell-name" placeholder="e.g. Blood Wave">
+
+    <label for="spell-category">Category:</label>
+    <select id="spell-category">
+        <option value="Blood Magic">Blood Magic</option>
+        <option value="Cryomancy">Cryomancy</option>
+        <option value="Gravity Magic">Gravity Magic</option>
+    </select>
+
+    <button id="add-button">Add to build</button>
+
+    <p id="message"></p>
+
+    <h2>Overview</h2>
+    <p>Total: <span id="count-total">0</span></p>
+    <p>Equipped: <span id="count-equipped">0</span></p>
+    <p>Not equipped: <span id="count-left">0</span></p>
+
+    <h2>Your build</h2>
+
+    <button class="filter-button" id="filter-all">All</button>
+    <button class="filter-button" id="filter-equipped">Equipped</button>
+    <button class="filter-button" id="filter-left">Not equipped</button>
+
+    <ul id="build-list"></ul>
+
+</body>
+</html>

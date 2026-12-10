@@ -4,12 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Entities</title>
-    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="../style.css">
+    <script src="../script.js" defer></script>
 </head>
 <body>
 
     <h1>
-        <a class="main-link" alt="Call Of Gaia" href="/index.html">Call Of Gaia</a>
+        <a class="main-link" alt="Call Of Gaia" href="../index.html">Call Of Gaia</a>
     </h1>
 
     <h1>Entities</h1>
@@ -76,7 +77,7 @@
              <tr>
             <th>
                 <details name="sidebar-nav" open>
-                    <summary onclick="document.getElementById('blood-class').scrollIntoView();">
+                    <summary data-target="blood-spells">
                         <h2>Blood Magic</h2>
                     </summary>
                     <table style="width: 100%;">
@@ -90,9 +91,8 @@
 
          <tr>
             <th>
-                <details name="sidebar-nav" open>
-                    <summary onclick="document.getElementById('gravity-class').scrollIntoView();">
-                        <h2>Gravity Magic</h2>
+                <details name="sidebar-nav" open><summary data-target="gravity-spells">                        
+                    <h2>Gravity Magic</h2>
                     </summary>
                     <table style="width: 100%;">
                         <tr><td><h4><a href="#gravity-wave" class="gravity-spell-link">Gravity Wave</a></h4></td></tr>
